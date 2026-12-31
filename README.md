@@ -1,3 +1,3 @@
-I've worked in fraud prevention and identity verification as a Technical Account Manager and Solutions Consultant, including at LexisNexis (ThreatMetrix) and AuthenticID.
+I work with customers on fraud prevention, identity verification, and cybersecurity software, in both pre-sales and post-sales.
 
 **[fraudlens](https://github.com/dantauber/fraudlens):** card fraud scoring on AWS, with Claude explaining each decision to an analyst.
